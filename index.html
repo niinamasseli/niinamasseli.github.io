@@ -7,35 +7,7 @@
     <meta name="author" content="Niina Mässeli">
     <meta name="description" content="Senior lecturer at Xamk Kotka Finland. Teaching Game Programming and Game Techology engineers.">
     <link rel="stylesheet" href="CSS/styles.css">
-   <style>
-        body {
-          padding: 25px;
-          background-color: white;
-          color: black;
-          font-size: 25px;
-        }
-        
-        .dark-mode {
-          background-color: black;
-          color: white;
-        }
-        .wrapper {
-  height: 100vh;
-  background-image: url('https://cs4.pikabu.ru/post_img/big/2016/05/14/11/1463253214123152134.jpg');
-  background-size: cover;
-  position: relative;
-  overflow: hidden;
-}
-.shadow {
-  position: absolute;
-  width: 200vw;
-  height: 200vh;
-  left: 50%;
-  top: 50%;
-  transform: translateX(-50%) translateY(-50%);
-  background-image: radial-gradient(circle at center, transparent, #000 20%);
-}
-        </style>
+
 </head>
 <body>
     <div class="shadow"> </div>
@@ -100,21 +72,6 @@
             <a href="https://github.com/niinamasseli/">GitHub</a>
         </div>
     </footer>
-    <script>
-        function darkLightMode(){
-            var element = document.body;
-            element.classList.toggle("dark-mode")
-        }
-    </script>
-    <script>
-        const shadow = document.querySelector('.shadow');
-
-document.addEventListener('mousemove', (e) => {
-  let x = e.clientX - (document.documentElement.clientWidth * 1.5);
-  let y = e.clientY - (document.documentElement.clientHeight * 1.5);
-  shadow.style.transform = 'translate(' + x + 'px, ' + y + 'px)';
-})
-    </script>
-   
+    
 </body>
 </html>
